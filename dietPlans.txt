@@ -1,0 +1,28 @@
+Cutting Monday
+1800
+03/02/2026
+
+Lean Tuesday
+2000
+03/03/2026
+
+Maintenance Wednesday
+2200
+03/04/2026
+
+Light Thursday
+1900
+03/05/2026
+
+Refuel Friday
+2300
+03/06/2026
+
+Balanced Saturday
+2100
+03/07/2026
+
+Easy Sunday
+2000
+03/08/2026
+

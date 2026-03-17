@@ -1,0 +1,28 @@
+Steps Monday
+10000
+03/02/2026
+
+Steps Tuesday
+12000
+03/03/2026
+
+Steps Wednesday
+9000
+03/04/2026
+
+Steps Thursday
+9000
+03/05/2026
+
+Steps Friday
+13000
+03/06/2026
+
+Steps Saturday
+15000
+03/07/2026
+
+Steps Sunday
+8000
+03/08/2026
+
